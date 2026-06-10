@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>More Info - Vernon Indoor Sports Project</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Vernon Indoor Sports Project</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="info.html" class="active">More Info</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>About the project</h1>
+      <p>
+        We're looking at building a basketball-focused, multi-purpose gym in Vernon, BC.
+        One full regulation court, with flexible time blocks for basketball, volleyball,
+        pickleball, badminton, dodgeball, and other indoor sports. Nothing is built yet.
+        We're gathering interest from players, members, and local businesses to help
+        decide if this moves forward, and what it should look like if it does.
+      </p>
+    </section>
+
+    <div class="note">
+      <strong>This is an early-stage project.</strong> Nothing on this site is a booking,
+      purchase, or commitment of any kind. If this moves forward, we'll follow up with
+      anyone who said it's okay to contact them.
+    </div>
+
+    <div class="section-card">
+      <h2>Memberships &amp; Drop-In</h2>
+      <p>
+        Interested in drop-in access, an individual membership, or youth programs?
+        Answer a few quick questions to help us gauge interest.
+      </p>
+      <button class="btn" onclick="openModal('membership-modal')">Membership Interest</button>
+    </div>
+
+    <div class="section-card">
+      <h2>Sponsors &amp; Partners</h2>
+      <p>
+        Naming rights, court branding, signage, or partnership opportunities.
+        Tell us what kind of partnership interests your business.
+      </p>
+      <button class="btn" onclick="openModal('sponsor-modal')">Sponsorship Interest</button>
+    </div>
+
+    <div class="section-card">
+      <h2>Contact Us</h2>
+      <p>
+        Questions, ideas, or feedback on the project? Send us a note.
+      </p>
+      <button class="btn" onclick="openModal('contact-modal')">Contact Us</button>
+    </div>
+  </main>
+
+  <footer>
+    Vernon Indoor Sports Project &mdash; early-stage planning. Expressions of interest only, no commitment required.
+  </footer>
+
+  <!-- Membership modal -->
+  <div class="modal-overlay" id="membership-modal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close" onclick="closeModal('membership-modal')">&times;</button>
+
+      <div id="membership-form-view">
+        <h2>Membership Interest</h2>
+        <p class="modal-subtitle">A few quick questions. This won't take long.</p>
+
+        <form id="membership-form">
+          <fieldset style="border: none; padding: 0; margin: 0;">
+            <legend style="font-weight: 600; margin-bottom: 0.35rem;">1. Interested in a membership option?</legend>
+            <div class="radio-group">
+              <label><input type="radio" name="membership_interest" value="yes" required /> Yes</label>
+              <label><input type="radio" name="membership_interest" value="no" /> No</label>
+            </div>
+          </fieldset>
+
+          <fieldset style="border: none; padding: 0; margin: 0;">
+            <legend style="font-weight: 600; margin-bottom: 0.35rem;">2. Would you prefer&hellip;</legend>
+            <div class="radio-group">
+              <label><input type="radio" name="membership_type" value="monthly" /> Monthly access (unlimited drop-in)</label>
+              <label><input type="radio" name="membership_type" value="punch_pass" /> Punch pass (pay-as-you-go)</label>
+              <label><input type="radio" name="membership_type" value="not_sure" /> Not sure / depends on price</label>
+            </div>
+          </fieldset>
+
+          <fieldset style="border: none; padding: 0; margin: 0;">
+            <legend style="font-weight: 600; margin-bottom: 0.35rem;">3. Would you or your kids join sports programs if offered?</legend>
+            <div class="radio-group">
+              <label><input type="radio" name="programs_interest" value="yes" required /> Yes</label>
+              <label><input type="radio" name="programs_interest" value="no" /> No</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="m-name">Name</label>
+            <input type="text" id="m-name" name="name" required />
+          </div>
+
+          <div class="field">
+            <label for="m-email">Email</label>
+            <input type="email" id="m-email" name="email" required />
+          </div>
+
+          <div class="field">
+            <label for="m-phone">Phone</label>
+            <input type="tel" id="m-phone" name="phone" />
+          </div>
+
+          <div class="field">
+            <label for="m-club">Club / Team Affiliation</label>
+            <input type="text" id="m-club" name="club_affiliation" placeholder="If applicable" />
+          </div>
+
+          <div class="field">
+            <label for="m-comments">Anything else?</label>
+            <textarea id="m-comments" name="comments" placeholder="Programs you'd want, age groups, anything else"></textarea>
+          </div>
+
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="ok_to_contact" value="yes" /> It's okay to contact me about updates on this project</label>
+          </div>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+
+      <div id="membership-success-view" class="modal-success" style="display: none;">
+        <div class="checkmark">&#10003;</div>
+        <h2>Got it. Thanks!</h2>
+        <p class="modal-subtitle">
+          We've recorded your interest. No commitment, no follow-up unless you said it's okay.
+        </p>
+        <button class="btn btn-secondary" onclick="closeModal('membership-modal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sponsorship modal -->
+  <div class="modal-overlay" id="sponsor-modal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close" onclick="closeModal('sponsor-modal')">&times;</button>
+
+      <div id="sponsor-form-view">
+        <h2>Sponsorship Interest</h2>
+        <p class="modal-subtitle">Nothing here is binding. This just helps us understand what's realistic.</p>
+
+        <form id="sponsor-form">
+          <fieldset style="border: none; padding: 0; margin: 0;">
+            <legend style="font-weight: 600; margin-bottom: 0.35rem;">What type of partnership interests you?</legend>
+            <p class="field-hint" style="margin-top: -0.25rem;">Select all that apply.</p>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="interest_facility_naming" value="yes" /> Facility naming rights</label>
+              <label><input type="checkbox" name="interest_court_logo" value="yes" /> Court logo / on-court branding</label>
+              <label><input type="checkbox" name="interest_wall_signage" value="yes" /> Wall signage / advertising</label>
+              <label><input type="checkbox" name="interest_partnership" value="yes" /> Partnership or client exchange</label>
+            </div>
+            <p class="field-hint">
+              Examples of partnerships or client exchanges: equipment or gear sponsorship in
+              exchange for branding, trading services (physio, nutrition, retail discounts) for
+              promotion or facility access, cross-promotion with members, concessions or pro
+              shop partnership, or sponsoring a specific program or event.
+            </p>
+          </fieldset>
+
+          <div class="field">
+            <label for="s-org">Business / Organization Name</label>
+            <input type="text" id="s-org" name="organization" required />
+          </div>
+
+          <div class="field">
+            <label for="s-name">Contact Name</label>
+            <input type="text" id="s-name" name="name" required />
+          </div>
+
+          <div class="field">
+            <label for="s-email">Email</label>
+            <input type="email" id="s-email" name="email" required />
+          </div>
+
+          <div class="field">
+            <label for="s-phone">Phone</label>
+            <input type="tel" id="s-phone" name="phone" />
+          </div>
+
+          <div class="field">
+            <label for="s-comments">Tell us more</label>
+            <textarea id="s-comments" name="comments" placeholder="What kind of partnership are you thinking about? Any specifics on what you'd offer or want."></textarea>
+          </div>
+
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="ok_to_contact" value="yes" /> It's okay to contact me about updates on this project</label>
+          </div>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+
+      <div id="sponsor-success-view" class="modal-success" style="display: none;">
+        <div class="checkmark">&#10003;</div>
+        <h2>Got it. Thanks!</h2>
+        <p class="modal-subtitle">
+          We've recorded your interest. No commitment, no follow-up unless you said it's okay.
+        </p>
+        <button class="btn btn-secondary" onclick="closeModal('sponsor-modal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact modal -->
+  <div class="modal-overlay" id="contact-modal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close" onclick="closeModal('contact-modal')">&times;</button>
+
+      <div id="contact-form-view">
+        <h2>Contact Us</h2>
+        <p class="modal-subtitle">Questions, ideas, or feedback. We'll read every message.</p>
+
+        <form id="contact-form">
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input type="email" id="c-email" name="email" required />
+          </div>
+
+          <div class="field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" required placeholder="What's on your mind?"></textarea>
+          </div>
+
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+
+      <div id="contact-success-view" class="modal-success" style="display: none;">
+        <div class="checkmark">&#10003;</div>
+        <h2>Message sent. Thanks!</h2>
+        <p class="modal-subtitle">We'll get back to you if needed.</p>
+        <button class="btn btn-secondary" onclick="closeModal('contact-modal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    function wireForm(formId, viewId, successId, formType) {
+      document.getElementById(formId).addEventListener("submit", (e) => {
+        e.preventDefault();
+        const form = e.target;
+        const data = { formType, timestamp: new Date().toISOString() };
+        new FormData(form).forEach((value, key) => {
+          data[key] = value;
+        });
+        submitToSheet(data);
+        document.getElementById(viewId).style.display = "none";
+        document.getElementById(successId).style.display = "block";
+      });
+    }
+
+    wireForm("membership-form", "membership-form-view", "membership-success-view", "membership");
+    wireForm("sponsor-form", "sponsor-form-view", "sponsor-success-view", "sponsorship");
+    wireForm("contact-form", "contact-form-view", "contact-success-view", "contact");
+  </script>
+</body>
+</html>

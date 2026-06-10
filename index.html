@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vernon Indoor Sports Project</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Vernon Indoor Sports Project</a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="info.html">More Info</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>We're exploring a basketball-focused, multi-purpose gym in Vernon, BC.</h1>
+      <p>
+        One full court, with flexible time blocks for basketball, volleyball,
+        pickleball, badminton, dodgeball, and more. Tell us when you'd use it.
+      </p>
+    </section>
+
+    <div class="grid-wrap">
+      <p class="grid-caption">
+        Click a time slot below to tell us you'd use the gym then. Pick as many as you like.
+      </p>
+
+      <div class="calendar-grid">
+        <div class="cell-head"></div>
+        <div class="cell-head">Mon</div>
+        <div class="cell-head">Tue</div>
+        <div class="cell-head">Wed</div>
+        <div class="cell-head">Thu</div>
+        <div class="cell-head">Fri</div>
+        <div class="cell-head">Sat</div>
+        <div class="cell-head">Sun</div>
+
+        <div class="cell-label">Early Morning<br /><span class="field-hint">Before 9am</span></div>
+        <button class="cell-slot" data-day="Monday" data-time="early_morning" data-time-label="Early Morning (before 9am)" aria-label="Monday, Early Morning"></button>
+        <button class="cell-slot" data-day="Tuesday" data-time="early_morning" data-time-label="Early Morning (before 9am)" aria-label="Tuesday, Early Morning"></button>
+        <button class="cell-slot" data-day="Wednesday" data-time="early_morning" data-time-label="Early Morning (before 9am)" aria-label="Wednesday, Early Morning"></button>
+        <button class="cell-slot" data-day="Thursday" data-time="early_morning" data-time-label="Early Morning (before 9am)" aria-label="Thursday, Early Morning"></button>
+        <button class="cell-slot" data-day="Friday" data-time="early_morning" data-time-label="Early Morning (before 9am)" aria-label="Friday, Early Morning"></button>
+        <button class="cell-slot" data-day="Saturday" data-time="early_morning" data-time-label="Early Morning (before 9am)" aria-label="Saturday, Early Morning"></button>
+        <button class="cell-slot" data-day="Sunday" data-time="early_morning" data-time-label="Early Morning (before 9am)" aria-label="Sunday, Early Morning"></button>
+
+        <div class="cell-label">Daytime<br /><span class="field-hint">9am&ndash;3pm</span></div>
+        <button class="cell-slot" data-day="Monday" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)" aria-label="Monday, Daytime"></button>
+        <button class="cell-slot" data-day="Tuesday" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)" aria-label="Tuesday, Daytime"></button>
+        <button class="cell-slot" data-day="Wednesday" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)" aria-label="Wednesday, Daytime"></button>
+        <button class="cell-slot" data-day="Thursday" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)" aria-label="Thursday, Daytime"></button>
+        <button class="cell-slot" data-day="Friday" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)" aria-label="Friday, Daytime"></button>
+        <button class="cell-slot" data-day="Saturday" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)" aria-label="Saturday, Daytime"></button>
+        <button class="cell-slot" data-day="Sunday" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)" aria-label="Sunday, Daytime"></button>
+
+        <div class="cell-label">Evening<br /><span class="field-hint">3pm&ndash;9pm</span></div>
+        <button class="cell-slot" data-day="Monday" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)" aria-label="Monday, Evening"></button>
+        <button class="cell-slot" data-day="Tuesday" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)" aria-label="Tuesday, Evening"></button>
+        <button class="cell-slot" data-day="Wednesday" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)" aria-label="Wednesday, Evening"></button>
+        <button class="cell-slot" data-day="Thursday" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)" aria-label="Thursday, Evening"></button>
+        <button class="cell-slot" data-day="Friday" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)" aria-label="Friday, Evening"></button>
+        <button class="cell-slot" data-day="Saturday" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)" aria-label="Saturday, Evening"></button>
+        <button class="cell-slot" data-day="Sunday" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)" aria-label="Sunday, Evening"></button>
+
+        <div class="cell-label">Late Night<br /><span class="field-hint">After 9pm</span></div>
+        <button class="cell-slot" data-day="Monday" data-time="late_night" data-time-label="Late Night (after 9pm)" aria-label="Monday, Late Night"></button>
+        <button class="cell-slot" data-day="Tuesday" data-time="late_night" data-time-label="Late Night (after 9pm)" aria-label="Tuesday, Late Night"></button>
+        <button class="cell-slot" data-day="Wednesday" data-time="late_night" data-time-label="Late Night (after 9pm)" aria-label="Wednesday, Late Night"></button>
+        <button class="cell-slot" data-day="Thursday" data-time="late_night" data-time-label="Late Night (after 9pm)" aria-label="Thursday, Late Night"></button>
+        <button class="cell-slot" data-day="Friday" data-time="late_night" data-time-label="Late Night (after 9pm)" aria-label="Friday, Late Night"></button>
+        <button class="cell-slot" data-day="Saturday" data-time="late_night" data-time-label="Late Night (after 9pm)" aria-label="Saturday, Late Night"></button>
+        <button class="cell-slot" data-day="Sunday" data-time="late_night" data-time-label="Late Night (after 9pm)" aria-label="Sunday, Late Night"></button>
+      </div>
+
+      <div class="mobile-picker">
+        <div class="field">
+          <label for="day-select">Day</label>
+          <select id="day-select">
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+            <option>Saturday</option>
+            <option>Sunday</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Time</label>
+          <div class="time-buttons">
+            <button type="button" data-time="early_morning" data-time-label="Early Morning (before 9am)">Early Morning<br /><small>Before 9am</small></button>
+            <button type="button" data-time="daytime" data-time-label="Daytime (9am&ndash;3pm)">Daytime<br /><small>9am&ndash;3pm</small></button>
+            <button type="button" data-time="evening" data-time-label="Evening (3pm&ndash;9pm)">Evening<br /><small>3pm&ndash;9pm</small></button>
+            <button type="button" data-time="late_night" data-time-label="Late Night (after 9pm)">Late Night<br /><small>After 9pm</small></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn btn-secondary" href="info.html">More Info</a>
+    </div>
+  </main>
+
+  <footer>
+    Vernon Indoor Sports Project &mdash; early-stage planning. Expressions of interest only, no commitment required.
+  </footer>
+
+  <!-- Court time modal -->
+  <div class="modal-overlay" id="court-modal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close" onclick="closeModal('court-modal')">&times;</button>
+
+      <div id="court-form-view">
+        <h2 id="court-modal-title">Express interest</h2>
+        <p class="modal-subtitle" id="court-modal-subtitle"></p>
+        <p class="field-hint">No commitment, just a vote. Help us make a gym happen.</p>
+
+        <form id="court-form">
+          <div class="field">
+            <label for="court-name">Name / Club or Team</label>
+            <input type="text" id="court-name" name="name" required />
+          </div>
+
+          <div class="field">
+            <label for="court-email">Email</label>
+            <input type="email" id="court-email" name="email" required />
+          </div>
+
+          <div class="field">
+            <label for="court-phone">Phone</label>
+            <input type="tel" id="court-phone" name="phone" />
+          </div>
+
+          <div class="field">
+            <label for="court-activity">Activity</label>
+            <select id="court-activity" name="activity" required>
+              <option value="">Select one&hellip;</option>
+              <option>Basketball</option>
+              <option>Volleyball</option>
+              <option>Pickleball</option>
+              <option>Badminton</option>
+              <option>Dodgeball</option>
+              <option>Futsal</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="court-hours">Hours per week</label>
+            <input type="number" id="court-hours" name="hours_per_week" min="0" step="0.5" placeholder="e.g. 2" />
+          </div>
+
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="ok_to_contact" value="yes" /> It's okay to contact me about updates on this project</label>
+          </div>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+
+      <div id="court-success-view" class="modal-success" style="display: none;">
+        <div class="checkmark">&#10003;</div>
+        <h2>Got it. Thanks!</h2>
+        <p class="modal-subtitle">
+          We've recorded your interest. No commitment, no follow-up unless you said it's okay.
+        </p>
+        <button class="btn btn-secondary" onclick="closeModal('court-modal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    let currentDay = "";
+    let currentTimeKey = "";
+    let currentTimeLabel = "";
+
+    function openCourtModal(day, timeKey, timeLabel) {
+      currentDay = day;
+      currentTimeKey = timeKey;
+      currentTimeLabel = timeLabel;
+      document.getElementById("court-modal-subtitle").textContent = day + " — " + timeLabel;
+      document.getElementById("court-form-view").style.display = "block";
+      document.getElementById("court-success-view").style.display = "none";
+      document.getElementById("court-form").reset();
+      openModal("court-modal");
+    }
+
+    document.querySelectorAll(".calendar-grid .cell-slot").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        openCourtModal(btn.dataset.day, btn.dataset.time, btn.dataset.timeLabel);
+      });
+    });
+
+    document.querySelectorAll(".time-buttons button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const select = document.getElementById("day-select");
+        openCourtModal(select.value, btn.dataset.time, btn.dataset.timeLabel);
+      });
+    });
+
+    document.getElementById("court-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const form = e.target;
+      const data = {
+        formType: "court_time",
+        day: currentDay,
+        time_block: currentTimeLabel,
+        name: form.name.value,
+        email: form.email.value,
+        phone: form.phone.value,
+        activity: form.activity.value,
+        hours_per_week: form.hours_per_week.value,
+        ok_to_contact: form.ok_to_contact.checked ? "yes" : "no",
+        timestamp: new Date().toISOString(),
+      };
+
+      submitToSheet(data);
+
+      document.getElementById("court-form-view").style.display = "none";
+      document.getElementById("court-success-view").style.display = "block";
+
+      document
+        .querySelectorAll(
+          '.calendar-grid .cell-slot[data-day="' + currentDay + '"][data-time="' + currentTimeKey + '"]'
+        )
+        .forEach((cell) => {
+          cell.classList.add("checked");
+          cell.innerHTML = "&#10003;";
+        });
+    });
+  </script>
+</body>
+</html>
